@@ -1,69 +1,69 @@
 {
- "updated": "2026-12-24T04:00+00:00",
+ "updated": "2026-12-24T11:00+00:00",
  "profile": "https://www.instagram.com/amierseoul/",
  "items": [
   {
-   "img": "img/1.webp?v=99b1f4e6",
+   "img": "img/1.webp?v=198e2559",
+   "link": "https://www.instagram.com/reel/DhU8CmizYJt/",
+   "type": "VIDEO",
+   "date": "2026-12-24",
+   "alt": "패딩 하나로 버티는 겨울, 퍼 한 겹"
+  },
+  {
+   "img": "img/2.webp?v=99b1f4e6",
    "link": "https://www.instagram.com/reel/DhSXPD_gBmD/",
    "type": "VIDEO",
    "date": "2026-12-23",
    "alt": "베일 데님"
   },
   {
-   "img": "img/2.webp?v=1f607e5f",
+   "img": "img/3.webp?v=1f607e5f",
    "link": "https://www.instagram.com/reel/DhPyfVex0wV/",
    "type": "VIDEO",
    "date": "2026-12-22",
    "alt": "솔리드 데님"
   },
   {
-   "img": "img/3.webp?v=64298857",
+   "img": "img/4.webp?v=64298857",
    "link": "https://www.instagram.com/reel/DhNNo9nAM7F/",
    "type": "VIDEO",
    "date": "2026-12-21",
    "alt": "온장고"
   },
   {
-   "img": "img/4.webp?v=0ac181d1",
+   "img": "img/5.webp?v=0ac181d1",
    "link": "https://www.instagram.com/reel/DhKo1K9RSos/",
    "type": "VIDEO",
    "date": "2026-12-20",
    "alt": "셔츠"
   },
   {
-   "img": "img/5.webp?v=84853b13",
+   "img": "img/6.webp?v=84853b13",
    "link": "https://www.instagram.com/reel/DhIEE2zxgWU/",
    "type": "VIDEO",
    "date": "2026-12-19",
    "alt": "워머티"
   },
   {
-   "img": "img/6.webp?v=035fbde7",
+   "img": "img/7.webp?v=035fbde7",
    "link": "https://www.instagram.com/reel/DhFfS77RXZZ/",
    "type": "VIDEO",
    "date": "2026-12-18",
    "alt": "베일 데님"
   },
   {
-   "img": "img/7.webp?v=15770299",
+   "img": "img/8.webp?v=15770299",
    "link": "https://www.instagram.com/reel/DhC6f1cBRRF/",
    "type": "VIDEO",
    "date": "2026-12-17",
    "alt": "밍크베어"
   },
   {
-   "img": "img/8.webp?v=e771e316",
+   "img": "img/9.webp?v=e771e316",
    "link": "https://www.instagram.com/p/DhAVzyVj7UF/",
    "type": "CAROUSEL_ALBUM",
    "date": "2026-12-16",
    "alt": "연말 모임 가는 날, 뭐 입을지 아직 못 정했다면?"
-  },
-  {
-   "img": "img/9.webp?v=6a7ec927",
-   "link": "https://www.instagram.com/p/DgXJEd8n_pu/",
-   "type": "CAROUSEL_ALBUM",
-   "date": "2026-11-30",
-   "alt": "겨울 옷, 남자들은 뭘 제일 많이 찾을까요?"
   }
  ]
 }
