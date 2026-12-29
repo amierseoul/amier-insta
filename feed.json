@@ -1,69 +1,69 @@
 {
- "updated": "2026-12-29T04:00+00:00",
+ "updated": "2026-12-29T11:00+00:00",
  "profile": "https://www.instagram.com/amierseoul/",
  "items": [
   {
-   "img": "img/1.webp?v=fb42dadf",
+   "img": "img/1.webp?v=5f9c2af0",
+   "link": "https://www.instagram.com/p/Dhh0IOOCb0-/",
+   "type": "CAROUSEL_ALBUM",
+   "date": "2026-12-29",
+   "alt": "아미르서울이 옷 고르는 기준 4가지."
+  },
+  {
+   "img": "img/2.webp?v=fb42dadf",
    "link": "https://www.instagram.com/reel/DhfPQD_xnbT/",
    "type": "VIDEO",
    "date": "2026-12-28",
    "alt": "와이드에 익숙해 슬림으로 못 돌아가는 분, 청바지도 와이드로"
   },
   {
-   "img": "img/2.webp?v=a18de9b7",
+   "img": "img/3.webp?v=a18de9b7",
    "link": "https://www.instagram.com/reel/DhcqbYexhhv/",
    "type": "VIDEO",
    "date": "2026-12-27",
    "alt": "겨울 아침 출근부터 퇴근까지, 내복 없이"
   },
   {
-   "img": "img/3.webp?v=8bbd06bb",
+   "img": "img/4.webp?v=8bbd06bb",
    "link": "https://www.instagram.com/reel/DhaFpz-RU_O/",
    "type": "VIDEO",
    "date": "2026-12-26",
    "alt": "무채색만 입는 분, 같은 자리 색 바꾸기"
   },
   {
-   "img": "img/4.webp?v=e79254c7",
+   "img": "img/5.webp?v=e79254c7",
    "link": "https://www.instagram.com/reel/DhXg2X5RS0Q/",
    "type": "VIDEO",
    "date": "2026-12-25",
    "alt": "폰 보느라 손 시린 분, 엄지구멍"
   },
   {
-   "img": "img/5.webp?v=a09422cf",
+   "img": "img/6.webp?v=a09422cf",
    "link": "https://www.instagram.com/reel/DhU8CmizYJt/",
    "type": "VIDEO",
    "date": "2026-12-24",
    "alt": "패딩 하나로 버티는 겨울, 퍼 한 겹"
   },
   {
-   "img": "img/6.webp?v=f7e95202",
+   "img": "img/7.webp?v=f7e95202",
    "link": "https://www.instagram.com/reel/DhSXPD_gBmD/",
    "type": "VIDEO",
    "date": "2026-12-23",
    "alt": "베일 데님"
   },
   {
-   "img": "img/7.webp?v=1f607e5f",
+   "img": "img/8.webp?v=1f607e5f",
    "link": "https://www.instagram.com/reel/DhPyfVex0wV/",
    "type": "VIDEO",
    "date": "2026-12-22",
    "alt": "솔리드 데님"
   },
   {
-   "img": "img/8.webp?v=64298857",
+   "img": "img/9.webp?v=64298857",
    "link": "https://www.instagram.com/reel/DhNNo9nAM7F/",
    "type": "VIDEO",
    "date": "2026-12-21",
    "alt": "온장고"
-  },
-  {
-   "img": "img/9.webp?v=0ac181d1",
-   "link": "https://www.instagram.com/reel/DhKo1K9RSos/",
-   "type": "VIDEO",
-   "date": "2026-12-20",
-   "alt": "셔츠"
   }
  ]
 }
